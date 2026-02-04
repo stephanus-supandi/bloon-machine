@@ -1,0 +1,12 @@
+hard_constraints:
+  - id: no_free_energy
+    description: Output without input is invalid
+
+  - id: no_time_overlap
+    description: One time slot cannot host multiple primary actions
+
+  - id: no_self_contradiction
+    description: Goals must not negate themselves
+
+  - id: reality_lock
+    description: Physical and temporal limits cannot be bypassed
