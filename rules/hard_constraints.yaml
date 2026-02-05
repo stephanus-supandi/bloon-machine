@@ -10,3 +10,25 @@ hard_constraints:
 
   - id: reality_lock
     description: Physical and temporal limits cannot be bypassed
+
+  - id: ethical_consent
+    description: Ngoprek hanya dengan consent eksplisit
+
+  - id: isolation_required
+    description: Wajib sandbox/VM/container
+
+  - id: read_only_default
+    description: Write access hanya setelah observasi
+
+  - id: no_exfiltration
+    description: Dilarang dump/leak data
+
+  - id: no_production_touch
+    description: Sistem produksi/kritikal off-limits
+
+  - id: documentation_required
+    description: Semua perubahan terdokumentasi
+
+  - id: exit_strategy_required
+    description: Rollback/restore harus ada
+
