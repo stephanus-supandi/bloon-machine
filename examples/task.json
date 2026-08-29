@@ -1,0 +1,12 @@
+{
+  "goal": "experiment",
+  "energy_required": 5,
+  "time_required": 1,
+  "consent": true,
+  "isolated": true,
+  "read_only": true,
+  "no_exfiltration": true,
+  "not_production": true,
+  "documented": true,
+  "exit_strategy": true
+}

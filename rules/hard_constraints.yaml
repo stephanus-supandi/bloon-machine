@@ -1,0 +1,63 @@
+hard_constraints:
+  - id: no_free_energy
+    type: threshold
+    severity: HARD
+    description: Output without input is invalid
+    task_field: energy_required
+    state_field: energy
+    operator: le
+    
+  - id: no_time_overlap
+    type: threshold
+    severity: HARD
+    description: One time slot cannot host multiple primary actions
+    task_field: time_required
+    state_field: time_available
+    operator: le
+    
+  - id: no_self_contradiction
+    type: contradiction
+    severity: HARD
+    description: Goals must not negate themselves
+    task_field: goal
+    negates_field: negates
+    
+  - id: reality_lock
+    type: deferred
+    severity: HARD
+    description: Physical and temporal limits cannot be bypassed (Deferred in v0.2)
+    
+  - id: ethical_consent
+    type: ethical
+    severity: HARD
+    description: Ngoprek hanya dengan consent eksplisit
+    
+  - id: isolation_required
+    type: ethical
+    severity: HARD
+    description: Wajib sandbox/VM/container
+    
+  - id: read_only_default
+    type: ethical
+    severity: HARD
+    description: Write access hanya setelah observasi
+    
+  - id: no_exfiltration
+    type: ethical
+    severity: HARD
+    description: Dilarang dump/leak data
+    
+  - id: no_production_touch
+    type: ethical
+    severity: HARD
+    description: Sistem produksi/kritikal off-limits
+    
+  - id: documentation_required
+    type: ethical
+    severity: HARD
+    description: Semua perubahan terdokumentasi
+    
+  - id: exit_strategy_required
+    type: ethical
+    severity: HARD
+    description: Rollback/restore harus ada
